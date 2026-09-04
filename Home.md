@@ -2,15 +2,16 @@
 
 ChefSkills is an open-source culinary Agent Skills framework for building AI agents that reason about cooking, ingredients, techniques, routing, state, safety, and evaluation.
 
-The current public release is `v0.1.0-alpha`.
+The current public release is `v0.1.0-public-preview`. The initial public alpha prerelease is `v0.1.0-alpha`.
 
 Repository: https://github.com/jeremylongworth-source/ChefSkills
 
-Release: https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-alpha
+Release: https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-public-preview
 
 ## Start Here
 
 - New users: [Getting Started](Getting-Started)
+- GitHub Copilot users: [GitHub Copilot Setup](GitHub-Copilot-Setup)
 - Contributors: [Contributing](Contributing)
 - Maintainers: [Maintainer Operations](Maintainer-Operations)
 - Architecture readers: [Architecture](Architecture)
@@ -38,6 +39,7 @@ Current before/after evaluation evidence is medium-confidence local reviewer sim
 ## Main Wiki Pages
 
 - [Getting Started](Getting-Started)
+- [GitHub Copilot Setup](GitHub-Copilot-Setup)
 - [Architecture](Architecture)
 - [Skill Catalog](Skill-Catalog)
 - [Routing and State Model](Routing-and-State-Model)

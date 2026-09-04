@@ -55,11 +55,13 @@ The repository currently has no package dependency manifest or lockfile, so depe
 
 1. Keep scope small and reviewable.
 2. Run `.\scripts\validate-all.ps1`.
-3. Confirm GitHub Actions passes.
-4. Update changelog and release notes.
-5. Tag from a validated commit.
-6. Publish or update the GitHub Release.
-7. Record any launch-state changes in `docs/audits/`.
+3. Run `gh skill publish --dry-run`.
+4. Confirm GitHub Actions passes.
+5. Update changelog and release notes.
+6. Tag from a validated commit.
+7. Publish with `gh skill publish --tag <version>` when the release should be installable through `gh skill`.
+8. Publish or update the GitHub Release.
+9. Record any launch-state changes in `docs/audits/`.
 
 ## Wiki Workflow
 

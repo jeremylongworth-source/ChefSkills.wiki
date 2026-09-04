@@ -10,6 +10,22 @@ This page is for developers, contributors, and agent builders who want to inspec
 
 The current validators use the Python standard library only.
 
+## Install For GitHub Copilot
+
+ChefSkills can be installed through GitHub CLI agent skills:
+
+```powershell
+gh skill install jeremylongworth-source/ChefSkills chef-core
+```
+
+Pin the public-preview release when reproducibility matters:
+
+```powershell
+gh skill install jeremylongworth-source/ChefSkills chef-core --agent github-copilot --scope project --pin v0.1.0-public-preview
+```
+
+See [GitHub Copilot Setup](GitHub-Copilot-Setup) for skill selection, scope guidance, and verification prompts.
+
 ## Clone
 
 ```powershell

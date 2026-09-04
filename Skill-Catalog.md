@@ -1,6 +1,6 @@
 # Skill Catalog
 
-ChefSkills `v0.1.0-alpha` includes thirteen culinary skills and two skillsets.
+ChefSkills `v0.1.0-public-preview` includes thirteen culinary skills and two skillsets.
 
 ## Skillsets
 

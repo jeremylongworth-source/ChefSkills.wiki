@@ -1,15 +1,15 @@
 # Release And Roadmap
 
-ChefSkills is public as `v0.1.0-alpha`.
+ChefSkills is public as `v0.1.0-public-preview`. The initial public alpha prerelease is `v0.1.0-alpha`.
 
-Release page: https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-alpha
+Release page: https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-public-preview
 
 Roadmap source: [`docs/open-source-roadmap.md`](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/open-source-roadmap.md)
 
 ## Current State
 
 - Repository visibility: public
-- Release: `v0.1.0-alpha`
+- Release: `v0.1.0-public-preview`
 - Readiness status: `ready_for_public_alpha_readiness_work`
 - Local validation: passing
 - GitHub Actions validation: passing
@@ -27,6 +27,7 @@ Roadmap source: [`docs/open-source-roadmap.md`](https://github.com/jeremylongwor
 - Repository settings review
 - Evidence-confidence decision
 - GitHub prerelease
+- GitHub skill-install public-preview release
 - Public launch check
 
 ## Post-Alpha Priorities
