@@ -58,6 +58,10 @@ python .\scripts\validate-live-evaluation-runs.py
 
 Live packets record fixture ids, route metadata, prompt hashes, model/context notes, planned output paths, output hashes after capture, reviewer decisions, report links, scorecard links, and rerun instructions.
 
+Current pending packet:
+
+- [`2026-09-04-foundation-live-smoke`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/evaluation/live-runs/2026-09-04-foundation-live-smoke)
+
 ## Evaluation Flow
 
 1. Select a fixture from `evaluation/fixtures.yaml`.
