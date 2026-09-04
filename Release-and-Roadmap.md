@@ -29,12 +29,13 @@ Roadmap source: [`docs/open-source-roadmap.md`](https://github.com/jeremylongwor
 - GitHub prerelease
 - GitHub skill-install public-preview release
 - Public launch check
+- Live-output harness scaffold
 
 ## Post-Alpha Priorities
 
 1. Watch first outside issue and pull request flow for template clarity.
 2. Monitor Dependabot and secret scanning alerts.
-3. Build a live-output evaluation harness before beta or broader claims.
+3. Capture and score the first live foundation smoke run before beta or broader claims.
 4. Use public-alpha feedback to choose the next specialist track.
 
 ## Future Expansion Tracks
