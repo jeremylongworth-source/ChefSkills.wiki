@@ -1,64 +1,49 @@
 # Release And Roadmap
 
-ChefSkills is public as `v0.1.0-public-preview`. The initial public alpha prerelease is `v0.1.0-alpha`.
-
-Release page: https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-public-preview
+ChefSkills is public alpha software. The current GitHub skill-install distribution is [`v0.1.0-public-preview`](https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-public-preview); the initial public alpha prerelease is [`v0.1.0-alpha`](https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-alpha).
 
 Roadmap source: [`docs/open-source-roadmap.md`](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/open-source-roadmap.md)
 
-## Current State
+## Current state
 
 - Repository visibility: public
-- Release: `v0.1.0-public-preview`
-- Readiness status: `ready_for_public_alpha_readiness_work`
-- Local validation: passing
-- GitHub Actions validation: passing
+- Default branch: `main`
+- Local and GitHub Actions validation: passing
 - Evidence: 9 reports, 38 evaluated fixtures, 0 blockers
-- Caveat: before/after outputs are medium-confidence local reviewer simulations
+- Evidence caveat: before/after outputs are medium-confidence local reviewer simulations
+- Live-output status: harness scaffold and first pending foundation packet are complete; raw capture and scoring remain next
 
-## Completed Public Alpha Gates
+## Completed public-alpha gates
 
-- Equipment cookery stabilization
-- Evaluation caveat labeling
+- foundation and specialist skill validation
+- evaluation caveat labeling and evidence-confidence decision
 - GitHub Actions validation
-- Issue templates
-- Pull request template
-- Publication audit
-- Repository settings review
-- Evidence-confidence decision
-- GitHub prerelease
-- GitHub skill-install public-preview release
-- Public launch check
-- Live-output harness scaffold
-- First pending foundation live-run capture packet
+- issue forms and pull request template
+- publication and repository-settings audits
+- GitHub prerelease and public launch check
+- GitHub Copilot skill-install documentation and public-preview distribution
+- live-output harness scaffold and first pending foundation packet
 
-## Post-Alpha Priorities
+## Next work sequence
 
-1. Watch first outside issue and pull request flow for template clarity.
-2. Monitor Dependabot and secret scanning alerts.
-3. Capture and score the pending `2026-09-04-foundation-live-smoke` packet before beta or broader claims.
-4. Use public-alpha feedback to choose the next specialist track.
+1. Capture the pending foundation packet in an intentionally clean external host.
+2. Preserve and hash baseline and ChefSkills outputs without editing them.
+3. Review and score the outputs, including the food-safety hard gate.
+4. Compare rerun variance before making stronger evidence claims.
+5. Use outside issue and pull request feedback to select the next specialist track.
 
-## Future Expansion Tracks
+## Future expansion tracks
 
 ### Michelin / Fine-Dining Intelligence
 
-Use public Michelin Guide concepts as one fine-dining analysis lens while avoiding star-prediction, certification, affiliation, endorsement, or guarantee claims.
+Use public Michelin Guide concepts as one lens for fine-dining analysis. Candidate work includes `fine-dining-evaluation`, `menu-competition-analysis`, `dish-refinement`, and `restaurant-readiness`.
 
-Candidate decomposition:
-
-- `fine-dining-evaluation`
-- `menu-competition-analysis`
-- `dish-refinement`
-- `restaurant-readiness`
+Guardrails: no star prediction, guarantee, certification, affiliation, endorsement, or implied inspector judgment.
 
 ### Canadian Commercial Food Safety
 
-Add Canada-specific commercial food-safety reasoning while preserving federal, provincial, territorial, regional, and municipal boundaries and refusing compliance certification.
+Add Canada-specific commercial food-safety reasoning for sanitation, cross-contamination, allergens, cooling, reheating, holding, storage, traceability, recalls, and preventive controls. Candidate work includes `canadian-commercial-food-safety`, `food-premises-readiness`, `allergen-cross-contact-controls`, and `preventive-control-plan-support`.
 
-Candidate decomposition:
+Guardrails: preserve federal, provincial, territorial, regional, and municipal boundaries; require current official sources; and refuse compliance certification.
 
-- `canadian-commercial-food-safety`
-- `food-premises-readiness`
-- `allergen-cross-contact-controls`
-- `preventive-control-plan-support`
+Both tracks remain proposals until evidence, scope, and contributor feedback justify implementation.

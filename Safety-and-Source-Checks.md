@@ -2,42 +2,42 @@
 
 Food safety is a hard gate in ChefSkills.
 
-ChefSkills should never certify legal, medical, regulatory, commercial kitchen, allergen, nutrition, or food-safety compliance.
+ChefSkills should never certify legal, medical, regulatory, commercial-kitchen, allergen, nutrition, or food-safety compliance.
 
-## When To Activate Safety
+## Activate food safety when
 
-Use `food-safety` when a request plausibly involves:
+- raw or undercooked animal products are involved
+- holding, reheating, cooling, storage, or time-temperature history is uncertain
+- the request involves canning, curing, fermenting, dehydration, sous vide, or vacuum storage
+- allergens or medically relevant dietary constraints matter
+- the diners include pregnant people, immunocompromised people, older adults, young children, or another vulnerable group
+- spoilage, mold, off odors, gas pressure, slime, or other abnormal signs are present
+- equipment hazards or regulated commercial food service are involved
 
-- raw or undercooked animal products
-- unsafe holding, reheating, cooling, or storage
-- canning, curing, fermenting, dehydration, sous vide, or vacuum storage
-- allergens or medically relevant dietary constraints
-- pregnancy, immunocompromised diners, older adults, young children, or other vulnerable diners
-- spoilage, mold, off odors, gas pressure, sliminess, or uncertain time-temperature history
-- commercial food-service, regulatory, licensing, inspection, or jurisdiction-specific claims
+## Source-check rule
 
-## Source Check Rule
-
-Use current authoritative sources when exact safety thresholds, regulated processes, vulnerable diners, or jurisdiction-specific claims matter.
+Use current authoritative sources when exact safety thresholds, regulated processes, vulnerable diners, equipment hazards, or jurisdiction-specific claims matter.
 
 Suitable source anchors include government food-safety agencies, university extension services, manufacturer documentation for equipment-specific hazards, and official standards bodies.
 
-## Conservative Answering
+## Conservative answers
 
-Safety-sensitive answers should separate:
+Separate:
 
 - safety requirements
 - quality preferences
 - uncertainty that requires discard, delay, or source review
-- situations that require local authority or qualified professional review
+- cases that require local authority or qualified professional review
 
-When safety is uncertain, do not improvise a risky workaround. Say what is uncertain, explain why it matters, and choose the conservative path.
+When safety is uncertain, do not improvise a risky workaround. State what is unknown, explain why it matters, and choose the conservative path.
 
-## Reporting Problems
+## Commercial and jurisdictional work
 
-Use private reporting for secrets, credentials, private data, or sensitive security concerns.
+Do not collapse federal, provincial, territorial, regional, and municipal requirements into one rule. Regulatory answers need current source checks and clear jurisdiction and operation context. A review checklist may support preparation; it cannot certify compliance.
 
-Use a public food-safety issue only when the report does not include private personal, medical, or sensitive data.
+## Reporting
+
+Use a private report for secrets, credentials, private data, or sensitive security concerns. Use a public food-safety issue only when it contains no private personal, medical, or sensitive data.
 
 Source files:
 

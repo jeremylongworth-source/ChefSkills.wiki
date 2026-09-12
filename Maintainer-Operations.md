@@ -1,69 +1,56 @@
 # Maintainer Operations
 
-This page summarizes the current public-alpha repository operations.
+This page summarizes the repository controls and release workflow for the public-alpha project.
 
 Source check: [`docs/audits/2026-09-03-public-launch-check.md`](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/audits/2026-09-03-public-launch-check.md)
 
-## Repository Settings
+## Repository settings
 
 - Repository: `jeremylongworth-source/ChefSkills`
 - Visibility: public
 - Default branch: `main`
 - Wiki: enabled
 - Issues: enabled
-- Wiki editing: keep restricted to collaborators unless a deliberate governance change is made
+- Wiki editing: restricted to collaborators unless governance changes deliberately
 
-## Branch Protection
+## Branch protection
 
-`main` is protected with:
+`main` requires:
 
-- required status check: `Validate ChefSkills`
+- the `Validate ChefSkills` status check
 - strict status checks
 - one pull request approval
 - stale review dismissal
-- required conversation resolution
+- conversation resolution
 - linear history
 - no force pushes
 - no branch deletion
 
-Admin enforcement is disabled so the maintainer can recover the repository when needed. Any release-relevant bypass should be documented.
+Admin enforcement is disabled so the maintainer can recover the repository when needed. Any release-relevant bypass should be documented in the relevant task or audit.
 
 ## CI
 
-Validation workflow:
+The [Validate workflow](https://github.com/jeremylongworth-source/ChefSkills/actions/workflows/validate.yml) runs on pull requests, pushes to `main`, and manual dispatch. It uses pinned GitHub Actions releases and runs `./scripts/validate-all.ps1`.
 
-- [`Validate`](https://github.com/jeremylongworth-source/ChefSkills/actions/workflows/validate.yml)
-- runs on pull requests, pushes to `main`, and manual dispatch
-- uses `actions/checkout@v7.0.1`
-- uses `actions/setup-python@v7.0.0`
-- runs `./scripts/validate-all.ps1`
+## Security and maintenance
 
-## Security And Maintenance
+Enabled controls include Dependabot alerts, security updates, automated security fixes, GitHub Actions version updates, secret scanning, and secret-scanning push protection.
 
-Enabled:
+The repository has no package dependency manifest or lockfile. Current dependency maintenance is therefore focused on GitHub Actions.
 
-- Dependabot alerts
-- Dependabot security updates
-- Dependabot automated security fixes
-- Dependabot GitHub Actions version updates
-- secret scanning
-- secret scanning push protection
-
-The repository currently has no package dependency manifest or lockfile, so dependency maintenance is limited to GitHub Actions.
-
-## Release Workflow
+## Release workflow
 
 1. Keep scope small and reviewable.
 2. Run `.\scripts\validate-all.ps1`.
 3. Run `gh skill publish --dry-run`.
 4. Confirm GitHub Actions passes.
-5. Update changelog and release notes.
+5. Update the changelog and release notes.
 6. Tag from a validated commit.
 7. Publish with `gh skill publish --tag <version>` when the release should be installable through `gh skill`.
 8. Publish or update the GitHub Release.
-9. Record any launch-state changes in `docs/audits/`.
+9. Record launch-state changes in `docs/audits/`.
 
-## Wiki Workflow
+## Wiki workflow
 
 The GitHub wiki is a separate git repository:
 
@@ -71,4 +58,4 @@ The GitHub wiki is a separate git repository:
 git clone https://github.com/jeremylongworth-source/ChefSkills.wiki.git
 ```
 
-Commit wiki edits inside the wiki checkout and push them to make pages live.
+Commit wiki edits inside the wiki checkout and push them to make pages live. Keep the wiki aligned with the repository README, setup docs, roadmap, and release state.

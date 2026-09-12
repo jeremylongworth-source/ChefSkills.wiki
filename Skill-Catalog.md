@@ -1,46 +1,45 @@
 # Skill Catalog
 
-ChefSkills `v0.1.0-public-preview` includes thirteen culinary skills and two skillsets.
+The `v0.1.0-public-preview` distribution contains 13 atomic skills and 2 YAML skillsets.
 
 ## Skillsets
 
-| Skillset | Purpose |
+| Skillset | Use it for |
 |---|---|
-| `chef` | Full culinary specialist skillset for cooking, recipe development, troubleshooting, substitution, scaling, and safety-aware kitchen reasoning. |
-| `recipe-development` | Focused skillset for creating, adapting, testing, and scaling recipes with ingredient reasoning and safety review. |
+| `chef` | Broad cooking, recipe development, troubleshooting, substitution, scaling, planning, and safety-aware reasoning |
+| `recipe-development` | Creating, adapting, testing, and scaling recipes |
 
-## Foundation Skills
+Source: [`skillsets/`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skillsets)
 
-| Skill | Purpose |
+## Foundation skills
+
+| Skill | Use it for |
 |---|---|
-| `chef-core` | Core culinary specialist behavior for broad cooking, recipe, menu, prep, troubleshooting, adaptation, and planning requests. |
-| `culinary-reasoning` | Diagnose culinary mechanisms and choose interventions for troubleshooting, sensory analysis, technique tradeoffs, and recovery. |
-| `ingredient-knowledge` | Reason about ingredient properties, functions, flavor roles, storage, and cooking behavior. |
-| `cooking-techniques` | Select and explain techniques, heat control, process sequence, doneness cues, and failure points. |
-| `ingredient-substitution` | Evaluate substitutions by function, flavor, texture, chemistry, dietary constraint, and side effects. |
-| `recipe-development` | Create, refine, test, and adapt recipes with quantities, sequence, cues, constraints, and iteration notes. |
-| `recipe-scaling` | Scale recipes across portions, equipment, timing, heat transfer, seasoning, and service workflow. |
-| `food-safety` | Evaluate hazards and give conservative handling, cooking, storage, reheating, preservation, allergen, and discard guidance. |
+| [`chef-core`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/chef-core) | Broad culinary specialist behavior |
+| [`culinary-reasoning`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/culinary-reasoning) | Mechanism-based diagnosis and recovery |
+| [`ingredient-knowledge`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/ingredient-knowledge) | Ingredient roles, properties, storage, and behavior |
+| [`cooking-techniques`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/cooking-techniques) | Technique selection, heat control, sequence, and failure points |
+| [`ingredient-substitution`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/ingredient-substitution) | Functional substitutions and side effects |
+| [`recipe-development`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/recipe-development) | Recipe creation, refinement, testing, and adaptation |
+| [`recipe-scaling`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/recipe-scaling) | Portions, vessels, heat transfer, seasoning, and service workflow |
+| [`food-safety`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/food-safety) | Hazards, handling, storage, preservation, allergens, and discard guidance |
 
-## Specialist Skills
+## Specialist skills
 
-| Skill | Purpose |
+| Skill | Use it for |
 |---|---|
-| `sauce-work` | Diagnose, build, finish, scale, and recover sauces through emulsion, reduction, starch, fat, acid, texture, and service cues. |
-| `baking-structure` | Diagnose and design baked-good structure through gluten, starch, hydration, binders, leavening, fat, mixing, pan geometry, and doneness cues. |
-| `protein-cookery` | Guide meat, poultry, seafood, egg, and plant-protein cookery through doneness, carryover, searing, braising, moisture, resting, and safety-aware quality tradeoffs. |
-| `fermentation` | Plan, evaluate, troubleshoot, and safety-gate home fermentation for vegetables, sauces, kombucha, brines, pH, salt, temperature, gas, spoilage, and storage. |
-| `equipment-cookery` | Plan, adapt, troubleshoot, and safety-gate cooking around equipment, appliances, vessels, heat transfer, capacity, airflow, pressure, microwaves, slow cookers, and tool substitutions. |
+| [`sauce-work`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/sauce-work) | Emulsions, reductions, starch, finishing, scaling, and recovery |
+| [`baking-structure`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/baking-structure) | Gluten, starch, hydration, binders, leavening, pan geometry, and crumb |
+| [`protein-cookery`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/protein-cookery) | Doneness, carryover, moisture, searing, braising, and safety-aware quality tradeoffs |
+| [`fermentation`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/fermentation) | Brines, salt, pH, gas, spoilage, storage, and home-fermentation boundaries |
+| [`equipment-cookery`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/skills/equipment-cookery) | Appliances, vessels, capacity, airflow, pressure, heat transfer, and substitutions |
 
-## Skill Quality Bar
+## Selection rule
 
-Each skill should have:
+Start with one primary skill and add only the supporting skills needed by the request. Activate `food-safety` whenever the request plausibly involves raw or undercooked animal products, time-temperature handling, preservation, fermentation, allergens, vulnerable diners, spoilage, equipment hazards, or regulated food service.
 
-- frontmatter with `name`, `description`, and `license`
-- a focused core workflow
-- an output contract or deliverable shape
-- at least one reference file
-- OpenAI agent metadata in `agents/openai.yaml`
-- routing, state, fixture, report, and scorecard updates when behavior changes
+## Skill quality bar
+
+Each skill should have focused frontmatter, a clear workflow, an output contract, at least one reference file, and OpenAI agent metadata. Routing, state, fixture, report, and scorecard updates are expected when behavior changes.
 
 See [Contributing](Contributing) for the review workflow.

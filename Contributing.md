@@ -1,31 +1,30 @@
 # Contributing
 
-ChefSkills prioritizes small, reviewable culinary skill changes over bulk-generated content.
+ChefSkills prioritizes small, reviewable culinary skill changes over bulk-generated content. A useful contribution makes a decision easier to inspect, route, validate, or safely decline.
 
-## Good Contributions
+## Good contributions
 
 - improve a skill's decision criteria, workflow, or output contract
 - add a focused reference that changes agent behavior
 - add realistic scenarios with expected routing
 - tighten safety guidance with cited, reviewable reasoning
-- improve validators or documentation
+- improve validators, evaluation tooling, or documentation
 
-Avoid:
+Avoid large recipe dumps, unreviewed food-safety claims, generic cooking advice, and new skills that duplicate an existing skill's responsibility.
 
-- large recipe dumps
-- unreviewed food-safety claims
-- generic cooking advice that does not improve agent decisions
-- adding a new skill when an existing skill can be improved
-
-## Contribution Flow
+## Contribution flow
 
 1. Open or link an issue when the change affects routing, safety, evaluation scope, or a new specialist skill.
-2. Keep changes small enough to review against one behavior or milestone.
-3. Add or update scenarios in `tests/scenarios/` and `tests/expected-routing.yaml` when routing changes.
-4. Add or update catalog cases, state examples, fixtures, reports, and scorecards when behavior expectations change.
+2. Keep the pull request small enough to review against one behavior or milestone.
+3. Update `tests/scenarios/` and `tests/expected-routing.yaml` when routing changes.
+4. Update catalog cases, state examples, fixtures, reports, and scorecards when behavior expectations change.
 5. Regenerate `evaluation/scorecards/summary.json` when scorecards change.
-6. Update README, roadmap, changelog, or release notes when public expectations change.
+6. Update public documentation or release notes when reader expectations change.
 7. Run validation before opening the pull request.
+
+## Skill quality bar
+
+Each skill should include concise frontmatter, a focused workflow, an output contract, at least one reference file, and OpenAI agent metadata. Behavior changes should have matching scenario or evaluation evidence when practical.
 
 ## Validation
 
@@ -35,27 +34,10 @@ Avoid:
 
 The GitHub Actions workflow runs the same validation suite on pushes and pull requests.
 
-## Issue Templates
+## Issue forms and pull requests
 
-Use the closest issue form:
+Use the closest issue form for routing bugs, skill proposals, food-safety concerns, or evaluation fixture ideas. Pull requests should explain the behavior changed, routing and safety impact, source-check needs, evaluation updates, and validation evidence.
 
-- routing bug
-- skill proposal
-- food-safety concern
-- evaluation fixture
+Templates: [`.github/ISSUE_TEMPLATE/`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/.github/ISSUE_TEMPLATE)
 
-Issue templates are stored under [`.github/ISSUE_TEMPLATE/`](https://github.com/jeremylongworth-source/ChefSkills/tree/main/.github/ISSUE_TEMPLATE).
-
-## Pull Requests
-
-Pull requests should explain:
-
-- what behavior changed
-- what files changed
-- whether routing changed
-- whether safety-sensitive guidance changed
-- whether source checks are needed
-- whether evaluation fixtures, reports, or scorecards changed
-- validation evidence
-
-Source file: [`CONTRIBUTING.md`](https://github.com/jeremylongworth-source/ChefSkills/blob/main/CONTRIBUTING.md)
+Read the repository [contribution guide](https://github.com/jeremylongworth-source/ChefSkills/blob/main/CONTRIBUTING.md) and [Code of Conduct](https://github.com/jeremylongworth-source/ChefSkills/blob/main/CODE_OF_CONDUCT.md) before contributing.

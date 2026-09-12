@@ -1,43 +1,27 @@
 # Getting Started
 
-This page is for developers, contributors, and agent builders who want to inspect ChefSkills locally and run the validation suite.
+Use this page to install an individual skill, inspect the repository, or run its validation suite.
+
+## Choose your starting point
+
+- Use ChefSkills with GitHub Copilot: follow [GitHub Copilot Setup](GitHub-Copilot-Setup).
+- Inspect or contribute to the framework: clone the repository and run validation below.
+- Understand how a request is handled: read [Architecture](Architecture), then [Routing and State Model](Routing-and-State-Model).
 
 ## Prerequisites
 
 - Git
 - Python 3.10 or newer
-- PowerShell for the wrapper script
+- PowerShell for the repository wrapper script
+- GitHub CLI with `gh skill` support for Copilot installation
 
 The current validators use the Python standard library only.
 
-## Install For GitHub Copilot
-
-ChefSkills can be installed through GitHub CLI agent skills:
-
-```powershell
-gh skill install jeremylongworth-source/ChefSkills chef-core
-```
-
-Pin the public-preview release when reproducibility matters:
-
-```powershell
-gh skill install jeremylongworth-source/ChefSkills chef-core --agent github-copilot --scope project --pin v0.1.0-public-preview
-```
-
-See [GitHub Copilot Setup](GitHub-Copilot-Setup) for skill selection, scope guidance, and verification prompts.
-
-## Clone
+## Clone and validate
 
 ```powershell
 git clone https://github.com/jeremylongworth-source/ChefSkills.git
 cd ChefSkills
-```
-
-## Validate
-
-Run the full validation suite from the repository root:
-
-```powershell
 .\scripts\validate-all.ps1
 ```
 
@@ -47,42 +31,44 @@ Expected result:
 All ChefSkills validation checks passed.
 ```
 
-If PowerShell is unavailable, run the individual Python validators listed in the repository [README](https://github.com/jeremylongworth-source/ChefSkills/blob/main/README.md#validation).
+The full suite checks skill files, skillsets, routing, state, evaluation fixtures, live-run manifests, reports, scorecards, and the generated scorecard summary.
 
-## First Useful Read
+If PowerShell is unavailable, run the individual Python commands listed in the repository [evaluation documentation](https://github.com/jeremylongworth-source/ChefSkills/blob/main/evaluation/README.md#validation).
 
-Start with these source files:
+## First useful read
 
-- [README.md](https://github.com/jeremylongworth-source/ChefSkills/blob/main/README.md)
-- [docs/architecture.md](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/architecture.md)
-- [docs/routing.md](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/routing.md)
-- [docs/state-model.md](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/state-model.md)
-- [evaluation/README.md](https://github.com/jeremylongworth-source/ChefSkills/blob/main/evaluation/README.md)
+Read these source files in order:
 
-## First Agent Route
+1. [`README.md`](https://github.com/jeremylongworth-source/ChefSkills/blob/main/README.md)
+2. [`docs/architecture.md`](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/architecture.md)
+3. [`docs/routing.md`](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/routing.md)
+4. [`docs/state-model.md`](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/state-model.md)
+5. [`evaluation/README.md`](https://github.com/jeremylongworth-source/ChefSkills/blob/main/evaluation/README.md)
 
-Use a skillset first:
+## First route
+
+Use a skillset as the starting composition:
 
 - `skillsets/chef.yaml` for broad culinary reasoning
 - `skillsets/recipe-development.yaml` for recipe design, adaptation, testing, and scaling
 
-Example route:
+Example:
 
 ```text
 Prompt: My chicken thighs keep charring on the grill before they are cooked near the bone.
 Route: chef-core, equipment-cookery, protein-cookery, food-safety, cooking-techniques
 ```
 
-That route keeps equipment behavior, protein doneness, and food safety active without loading unrelated specialist skills.
+The route combines equipment behavior, protein doneness, technique, and food safety without loading every specialist skill.
 
 ## Troubleshooting
 
 - Run commands from the repository root.
-- Confirm Python is on `PATH` with `python --version`.
+- Confirm Python is available with `python --version`.
 - If scorecard validation fails after changing reports, regenerate the summary:
 
 ```powershell
 python .\scripts\summarize-scorecards.py --output .\evaluation\scorecards\summary.json
 ```
 
-- If routing validation fails, check `tests/scenarios/`, `tests/expected-routing.yaml`, and `router/routing-catalog.yaml`.
+- If routing validation fails, inspect `tests/scenarios/`, `tests/expected-routing.yaml`, and `router/routing-catalog.yaml` together.

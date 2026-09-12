@@ -2,49 +2,49 @@
 
 ChefSkills is an open-source culinary Agent Skills framework for building AI agents that reason about cooking, ingredients, techniques, routing, state, safety, and evaluation.
 
-The current public release is `v0.1.0-public-preview`. The initial public alpha prerelease is `v0.1.0-alpha`.
+The current public release is [`v0.1.0-public-preview`](https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-public-preview). The initial public alpha prerelease is [`v0.1.0-alpha`](https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-alpha).
 
-Repository: https://github.com/jeremylongworth-source/ChefSkills
+Repository: [github.com/jeremylongworth-source/ChefSkills](https://github.com/jeremylongworth-source/ChefSkills)
 
-Release: https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-public-preview
+## Choose a path
 
-## Start Here
+| You want to... | Start here |
+|---|---|
+| Install a skill for GitHub Copilot | [GitHub Copilot Setup](GitHub-Copilot-Setup) |
+| Clone the repository and run checks | [Getting Started](Getting-Started) |
+| Understand the framework | [Architecture](Architecture) |
+| Choose a skill or route a request | [Skill Catalog](Skill-Catalog) and [Routing and State Model](Routing-and-State-Model) |
+| Review evidence and scoring | [Evaluation Workflow](Evaluation-Workflow) |
+| Review safety boundaries and source use | [Safety and Source Checks](Safety-and-Source-Checks) |
+| Propose or review a change | [Contributing](Contributing) |
+| Maintain releases and repository controls | [Maintainer Operations](Maintainer-Operations) |
 
-- New users: [Getting Started](Getting-Started)
-- GitHub Copilot users: [GitHub Copilot Setup](GitHub-Copilot-Setup)
-- Contributors: [Contributing](Contributing)
-- Maintainers: [Maintainer Operations](Maintainer-Operations)
-- Architecture readers: [Architecture](Architecture)
-- Evaluation reviewers: [Evaluation Workflow](Evaluation-Workflow)
+## At a glance
 
-## What ChefSkills Is
+ChefSkills separates culinary behavior into five layers:
 
-ChefSkills is a portable skill framework, not a recipe corpus. It separates culinary behavior into:
+- focused skills under `skills/`
+- installable YAML bundles under `skillsets/`
+- routing rules under `router/`
+- cooking-state concepts under `state/`
+- scenarios, reports, scorecards, and safety gates under `evaluation/`
 
-- focused skills
-- installable skillsets
-- routing rules
-- state models
-- validation scenarios
-- evaluation reports and scorecards
+The project is a behavior framework, not a recipe corpus. Its purpose is to make culinary AI more inspectable, easier to test, and clearer about uncertainty.
 
-The goal is to make AI culinary assistance more inspectable, safer, and easier to test.
+## Current evidence
 
-## Alpha Boundaries
+The repository currently contains 9 evaluation reports covering 38 fixtures with no recorded blockers. These before/after outputs are medium-confidence local reviewer simulations. They are useful for regression tracking, but they are not live benchmark results, external validation, certification, or a guarantee of future model behavior.
 
-ChefSkills does not certify legal, medical, regulatory, commercial kitchen, allergen, nutrition, or food-safety compliance.
+A provider-neutral live-output harness is available. The first foundation smoke packet is pending external capture and scoring; see [Evaluation Workflow](Evaluation-Workflow).
 
-Current before/after evaluation evidence is medium-confidence local reviewer simulation evidence, not live benchmark output. See [Evaluation Workflow](Evaluation-Workflow) and [Release and Roadmap](Release-and-Roadmap).
+## Boundaries
 
-## Main Wiki Pages
+Food safety is a hard gate. ChefSkills does not certify legal, medical, regulatory, commercial-kitchen, allergen, nutrition, or food-safety compliance. Safety-sensitive work requires current authoritative sources, conservative uncertainty handling, and escalation to the relevant authority or qualified professional when appropriate.
 
-- [Getting Started](Getting-Started)
-- [GitHub Copilot Setup](GitHub-Copilot-Setup)
-- [Architecture](Architecture)
-- [Skill Catalog](Skill-Catalog)
-- [Routing and State Model](Routing-and-State-Model)
-- [Evaluation Workflow](Evaluation-Workflow)
-- [Safety and Source Checks](Safety-and-Source-Checks)
-- [Contributing](Contributing)
-- [Release and Roadmap](Release-and-Roadmap)
-- [Maintainer Operations](Maintainer-Operations)
+## Reference map
+
+- [Repository README](https://github.com/jeremylongworth-source/ChefSkills#readme)
+- [Architecture source](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/architecture.md)
+- [Evaluation source](https://github.com/jeremylongworth-source/ChefSkills/tree/main/evaluation)
+- [Open-source roadmap](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/open-source-roadmap.md)
+- [Latest release](https://github.com/jeremylongworth-source/ChefSkills/releases/tag/v0.1.0-public-preview)
