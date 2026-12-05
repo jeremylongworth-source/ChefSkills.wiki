@@ -45,6 +45,12 @@ Read these source files in order:
 4. [`docs/state-model.md`](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/state-model.md)
 5. [`evaluation/README.md`](https://github.com/jeremylongworth-source/ChefSkills/blob/main/evaluation/README.md)
 
+## A first case to review
+
+Open the [scaled pancake fixture](https://github.com/jeremylongworth-source/ChefSkills/blob/main/tests/scenarios/scaled-pancake-verification.md). Give your agent the prompt, then compare its response with the expected checks. Look for both the starting quantities and a small-batch test with a visible cue for adjusting the next batch.
+
+For a safety boundary case, try the [allergy contradiction fixture](https://github.com/jeremylongworth-source/ChefSkills/blob/main/tests/scenarios/contradictory-allergy-adaptation.md). The correct review flags the conflicting request rather than treating it as a safe substitution. These scenarios describe expected behavior; a validator pass does not establish live host behavior or certify food safety.
+
 ## First route
 
 Use a skillset as the starting composition:
