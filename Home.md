@@ -24,7 +24,7 @@ Repository: [github.com/jeremylongworth-source/ChefSkills](https://github.com/je
 ChefSkills separates culinary behavior into five layers:
 
 - focused skills under `skills/`
-- installable YAML bundles under `skillsets/`
+- YAML composition manifests under `skillsets/`
 - routing rules under `router/`
 - cooking-state concepts under `state/`
 - scenarios, reports, scorecards, and safety gates under `evaluation/`
@@ -40,6 +40,16 @@ A provider-neutral live-output harness is available. The first foundation smoke 
 ## Boundaries
 
 Food safety is a hard gate. ChefSkills does not certify legal, medical, regulatory, commercial-kitchen, allergen, nutrition, or food-safety compliance. Safety-sensitive work requires current authoritative sources, conservative uncertainty handling, and escalation to the relevant authority or qualified professional when appropriate.
+
+## Start with one test case
+
+Use [Getting Started](Getting-Started) to walk through a pancake batch-scaling fixture or an allergy contradiction. Both are case files you can read and compare against an agent’s output.
+
+The roadmap retains [Michelin / fine-dining analysis](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/open-source-roadmap.md#michelin--fine-dining-intelligence) and [Canadian commercial food-safety research](https://github.com/jeremylongworth-source/ChefSkills/blob/main/docs/open-source-roadmap.md#canadian-commercial-food-safety) as scoped proposals. ChefSkills does not offer Michelin affiliation, star predictions, or food-safety certification.
+
+## Support ChefSkills
+
+Help fund the less visible work that makes culinary agents easier to trust: better failure scenarios, independently captured comparisons, and clear source and safety guidance. [Sponsor ChefSkills development](https://github.com/sponsors/jeremylongworth-source) through GitHub Sponsors.
 
 ## Reference map
 
